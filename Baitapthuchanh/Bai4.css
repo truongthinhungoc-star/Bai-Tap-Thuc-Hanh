@@ -1,0 +1,87 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #ffffff;
+}
+
+/* 1. Header (Khối xám lớn phía trên) */
+.header {
+    background-color: #e5e5e5;
+    padding: 15px;
+    text-align: center;
+    color: #808080;
+    margin-bottom: 15px;
+}
+
+.row::after {
+    content: "";
+    clear: both;
+    display: table;
+}
+
+/* 2. Cột Menu bên trái (Cột xám chứa 4 nút) */
+.menu {
+    float: left;
+    width: 20%;
+    padding: 10px;
+    background-color: #e5e5e5; /* Màu nền xám cho cả vùng menu */
+}
+
+/* Môi đường link là một nút hình chữ nhật màu xám đậm hơn một chút hoặc viền rõ */
+.menu a {
+    background-color: #e5e5e5;
+    border: 1px solid #cccccc; /* Thêm viền để rõ khung */
+    padding: 8px;
+    margin-bottom: 8px;
+    display: block;
+    width: 100%;
+    text-align: center;
+    color: #000;
+    text-decoration: underline;
+    font-weight: bold;
+}
+
+/* 3. Phần Nội dung chính ở giữa (Nền trắng) */
+.main {
+    float: left;
+    width: 60%;
+    padding: 0 20px;
+    color: #666;
+}
+
+.main h2 {
+    color: #808080;
+    margin-top: 0;
+}
+
+/* 4. Cột About bên phải (Khối xám lớn) */
+.right {
+    background-color: #e5e5e5; /* Khối khung màu xám */
+    float: left;
+    width: 20%;
+    padding: 15px;
+    text-align: center;
+    color: #808080;
+}
+
+/* 5. Footer (Khối xám phía dưới cùng) */
+.footer {
+    background-color: #e5e5e5;
+    text-align: center;
+    padding: 10px;
+    margin-top: 15px;
+    color: #808080;
+}
+
+/* Responsive cho điện thoại (<= 620px) */
+@media only screen and (max-width: 620px) {
+    .menu, .main, .right {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+}
