@@ -1,0 +1,35 @@
+/* Mỗi hàng sẽ chứa 2 nhóm ô nhập liệu nằm ngang */
+.form-row {
+    display: flex;
+    gap: 20px;            /* Khoảng cách giữa 2 cột */
+    margin-bottom: 12px;  /* Khoảng cách giữa hàng trên và hàng dưới */
+}
+
+/* Mỗi nhóm gồm Label + Input nằm ngang liền nhau */
+.field-group {
+    display: flex;
+    align-items: center;
+}
+
+.field-group label {
+    width: 100px;         /* Độ rộng cố định cho nhãn */
+    font-weight: normal;
+}
+
+.field-group input {
+    width: 200px;         /* Độ rộng cho ô nhập liệu */
+    padding: 3px 5px;
+    border: 1px solid #767676;
+}
+
+/* Các nút bấm */
+.buttons {
+    margin-top: 15px;
+    margin-bottom: 20px;
+}
+
+.buttons button {
+    padding: 3px 10px;
+    margin-right: 5px;
+    cursor: pointer;
+}
