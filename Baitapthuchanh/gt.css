@@ -1,0 +1,45 @@
+button {
+    padding: 8px 15px;
+    margin: 5px;
+    cursor: pointer;
+}
+
+/* Đưa chuột vào nút thì nút sáng lên */
+button:hover {
+    background-color: yellow;
+    color: red;
+    font-weight: bold;
+}
+
+.den {
+    width: 100px;
+    background-color: #222;
+    padding: 10px;
+    margin-top: 20px;
+    border-radius: 10px;
+}
+
+.bong-den {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    margin: 10px auto;
+    opacity: 0.3;
+}
+
+#red {
+    background-color: red;
+}
+
+#yellow {
+    background-color: yellow;
+}
+
+#green {
+    background-color: green;
+}
+
+.bong-den.sang {
+    opacity: 1;
+    box-shadow: 0 0 20px white;
+}
